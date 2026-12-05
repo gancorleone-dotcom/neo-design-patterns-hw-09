@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+users.csv
+users.json
+users.xml
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
